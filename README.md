@@ -1,3 +1,5 @@
+![House Price Prediction](thumbnail.png)
+
 # House Prices Prediction (Ames Housing)
 
 This project focuses on predicting house sale prices using the Ames Housing dataset.
